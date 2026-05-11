@@ -1,0 +1,83 @@
+# 1. How are entities defined and represented in the Entity Relationship Diagram (ERD)?
+
+Entities are objects, people, places, or things that store information in a database.  
+Entities are represented in an ERD using rectangles.
+
+Examples of entities:
+- People
+- Pets
+- Doctors
+- Students
+
+Example:
+[PEOPLE]
+
+---
+
+# 2. How are attributes defined and associated with entities?
+
+Attributes are characteristics or details that describe an entity.  
+Attributes are connected to entities and are represented using ovals.
+
+Examples:
+- Name
+- Age
+- Phone Number
+- Pet Type
+
+Example:
+
+(Name)
+   |
+[PEOPLE]
+
+
+# 3. What is a relationship in the context, how you represent them, and how does it connect entities?
+
+A relationship shows how entities are connected to each other in a database.  
+Relationships are represented using diamonds in an ERD.
+
+Relationships explain how one entity interacts with another.
+
+Example:
+A person owns a pet.
+
+Diagram Example:
+
+[PEOPLE] ---- <owns>> ---- [PETS]
+
+The diamond "OWNS" connects the PEOPLE entity to the PETS entity.
+
+
+# 4. List and describe the different types of Relationships found (Cardinality).
+
+## One-to-One (1:1)
+One record in Entity A connects to one record in Entity B.
+
+Example:
+One person has one passport.
+
+Example:
+PERSON ---- 1:1 ---- PASSPORT
+
+
+
+## One-to-Many (1:M)
+One record in Entity A connects to many records in Entity B.
+
+Example:
+One person can own many pets.
+
+Example:
+PERSON ---- 1:M ---- PETS
+
+
+## Many-to-Many (M:N)
+Many records in Entity A connect to many records in Entity B.
+
+Example:
+Students can enroll in many classes, and classes can have many students.
+
+Example:
+STUDENTS ---- M:N ---- COURSES
+
